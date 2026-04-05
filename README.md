@@ -13,7 +13,7 @@ This project demonstrates the deployment and configuration of a LAMP (Linux, Apa
 - Tested application accessibility via public IP
 
 ## Access
-http://ec2-100-53-60-216.compute-1.amazonaws.com/phpmyadmin/index.php?route=/
+Access available upon request (server may be stopped for cost optimization)
 
 ## Technologies Used
 - AWS EC2
@@ -25,8 +25,8 @@ http://ec2-100-53-60-216.compute-1.amazonaws.com/phpmyadmin/index.php?route=/
 
 ##  Challenges Faced
 - Case sensitivity issue in URL paths (phpMyAdmin vs phpmyadmin)
-- File and directory permission errors<img width="762" height="345" alt="Screenshot 2026-04-05 230040" src="https://github.com/user-attachments/assets/f17907bf-f0bf-47b2-80bb-4d3192fc5128" />
-<img width="1332" height="692" alt="Screenshot 2026-04-05 225846" src="https://github.com/user-attachments/assets/5d02ac33-1a0d-406b-a07a-0b5771ae589e" />
+- File and directory permission errors
+
 
 - Apache service configuration and restart issues
 - Initial phpMyAdmin access troubleshooting
@@ -36,4 +36,22 @@ http://ec2-100-53-60-216.compute-1.amazonaws.com/phpmyadmin/index.php?route=/
 - Linux file system structure and permissions
 - Basic database security practices
 - Troubleshooting real-world server issues
+## 📸 Screenshots
 
+## 📸 Screenshots
+
+## phpMyAdmin Dashboard
+![phpMyAdmin]<img width="1332" height="692" alt="Screenshot 2026-04-05 225846" src="https://github.com/user-attachments/assets/03c182b2-5c9c-49ba-9eab-2a1e765b8a0d" />
+
+##  Commands Used
+sudo yum update -y  
+sudo yum install httpd php mariadb-server -y  
+sudo systemctl start httpd  
+sudo systemctl enable httpd  
+sudo mysql_secure_installation  
+
+##  Architecture
+User → Browser → Apache → PHP → MariaDB
+
+## My amazon cli page
+<img width="762" height="345" alt="Screenshot 2026-04-05 230040" src="https://github.com/user-attachments/assets/9d48a620-292c-466d-a083-ea18c291ccf3" />
